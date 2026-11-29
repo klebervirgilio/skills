@@ -53,8 +53,10 @@ Write the returned array, unchanged, to a temp JSON file (for example `/tmp/ig-<
 
 ## 3. Download and merge
 
+Run `scripts/ig_download.py` from this skill's directory (for example `~/.agents/skills/instagram-download/`):
+
 ```bash
-python3 ~/.agents/skills/instagram-download/scripts/ig_download.py \
+python3 <skill-dir>/scripts/ig_download.py \
   --urls-file /tmp/ig-<shortcode>.json \
   --output ~/Downloads/instagram-<shortcode>.mp4
 ```
